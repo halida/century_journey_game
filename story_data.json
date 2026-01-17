@@ -1,0 +1,355 @@
+{
+  "start": {
+    "text": "1992年，江南小镇。\n\n你今年16岁，是家中的独子。父母都在镇上的工厂工作，家里虽不富裕但也衣食无忧。\n这个夏天，你刚刚初中毕业，面临着人生的重要选择。",
+    "choices": [
+      {
+        "text": "继续读高中，准备考大学",
+        "consequences": {
+          "education": 1,
+          "money": -50,
+          "age_change": 2
+        },
+        "next_chapter": "high_school"
+      },
+      {
+        "text": "去城里打工，帮家里减轻负担",
+        "consequences": {
+          "money": 100,
+          "reputation": -5
+        },
+        "next_chapter": "city_work"
+      },
+      {
+        "text": "留在镇上跟父亲学手艺",
+        "consequences": {
+          "skills": 1,
+          "money": 50
+        },
+        "next_chapter": "apprentice"
+      }
+    ]
+  },
+
+  "high_school": {
+    "text": "两年后，你已经是一名高二学生了。\n\n高中的生活并不轻松，尤其是数学和物理让你头疼。但是语文老师经常表扬你的作文写得好。\n这个学期末，学校要分文理科了。",
+    "choices": [
+      {
+        "text": "选择理科，将来好找工作",
+        "consequences": {
+          "education": 2,
+          "happiness": -5
+        },
+        "next_chapter": "science_student"
+      },
+      {
+        "text": "选择文科，发挥你的写作特长",
+        "consequences": {
+          "education": 2,
+          "happiness": 5
+        },
+        "next_chapter": "art_student"
+      },
+      {
+        "text": "退学去南方打工，很多同学都去了",
+        "consequences": {
+          "education": 0,
+          "money": 200
+        },
+        "next_chapter": "south_factory"
+      }
+    ]
+  },
+
+  "city_work": {
+    "text": "你来到省城，在一个建筑工地当小工。\n\n每天工作很辛苦，但是能赚到钱。晚上住在工棚里，和来自全国各地的农民工聊天，了解了很多新鲜事。\n工地上的包工头看你聪明勤快，想让你学当会计。",
+    "choices": [
+      {
+        "text": "学会计，这可能有前途",
+        "consequences": {
+          "education": 1,
+          "money": 150
+        },
+        "next_chapter": "accounting_study"
+      },
+      {
+        "text": "继续当小工，多赚点钱回家",
+        "consequences": {
+          "money": 300,
+          "reputation": 5
+        },
+        "next_chapter": "hard_labor"
+      },
+      {
+        "text": "辞职去批发市场摆摊",
+        "consequences": {
+          "money": -100,
+          "reputation": 10
+        },
+        "next_chapter": "small_business"
+      }
+    ]
+  },
+
+  "apprentice": {
+    "text": "你开始跟父亲学习木匠手艺。\n\n父亲是个老实本分的木匠，技术不错但不太会说话。每天你们一起工作，制作各种家具。\n虽然生活平淡，但你能感受到父亲为你感到骄傲。\n一个老客户看中了你的手艺，邀请你去市里开店。",
+    "choices": [
+      {
+        "text": "接受邀请，去市里开店",
+        "consequences": {
+          "money": -200,
+          "reputation": 10,
+          "happiness": 5
+        },
+        "next_chapter": "town_shop"
+      },
+      {
+        "text": "留在镇上继承父亲的手艺",
+        "consequences": {
+          "reputation": 15,
+          "happiness": 10
+        },
+        "next_chapter": "inherited_craft"
+      }
+    ]
+  },
+
+  "science_student": {
+    "text": "高考结束了，你的估分刚刚过重点线。\n\n填报志愿时，你面临几个选择：\n- 读个普通的理工科专业，毕业好找工作\n- 复读一年，冲刺更好的大学\n- 听从家里的建议，报考师范类大学",
+    "choices": [
+      {
+        "text": "读普通的工科专业",
+        "consequences": {
+          "education": 4,
+          "money": 200
+        },
+        "next_chapter": "engineering_grad",
+        "ending": "engineer"
+      },
+      {
+        "text": "复读一年，考更好的大学",
+        "consequences": {
+          "education": 5,
+          "money": -100,
+          "happiness": -10,
+          "age_change": 1
+        },
+        "next_chapter": "top_university"
+      },
+      {
+        "text": "读师范，当老师",
+        "consequences": {
+          "education": 4,
+          "reputation": 20,
+          "happiness": 5
+        },
+        "next_chapter": "teacher",
+        "ending": "scholar"
+      }
+    ]
+  },
+
+  "art_student": {
+    "text": "高考结束了，你考上了省里的重点大学中文系。\n\n大学里，你发现自己对写作的热情。\n大三的时候，你面临选择：\n- 准备考研，以后当作家或学者\n- 找工作，先解决经济问题\n- 和同学一起创业搞文化公司",
+    "choices": [
+      {
+        "text": "考研，继续深造",
+        "consequences": {
+          "education": 5,
+          "money": -50
+        },
+        "next_chapter": "graduate_study",
+        "ending": "scholar"
+      },
+      {
+        "text": "找工作，进报社",
+        "consequences": {
+          "money": 100,
+          "reputation": 15
+        },
+        "next_chapter": "journalist",
+        "ending": "artist"
+      },
+      {
+        "text": "创业搞文化公司",
+        "consequences": {
+          "money": -300,
+          "happiness": 10
+        },
+        "next_chapter": "cultural_entrepreneur",
+        "ending": "entrepreneur"
+      }
+    ]
+  },
+
+  "accounting_study": {
+    "text": "你白天在工地工作，晚上上夜校学会计。\n\n两年后，你拿到了会计证书。这时工地项目结束了，你需要找新工作。\n正在这时，一个房地产开发公司招人，待遇不错。",
+    "choices": [
+      {
+        "text": "去房地产公司当会计",
+        "consequences": {
+          "money": 200,
+          "reputation": 10
+        },
+        "next_chapter": "real_estate_employee",
+        "ending": "official"
+      },
+      {
+        "text": "自己接私活做账",
+        "consequences": {
+          "money": -100,
+          "happiness": 15
+        },
+        "next_chapter": "freelance_accountant",
+        "ending": "entrepreneur"
+      }
+    ]
+  },
+
+  "small_business": {
+    "text": "你在批发市场租了个小摊位，开始卖服装。\n\n刚开始生意不好，但慢慢地你学会了选货和谈价钱。\n一年后，你决定扩大规模。",
+    "choices": [
+      {
+        "text": "租更大的店铺",
+        "consequences": {
+          "money": -500,
+          "reputation": 20
+        },
+        "next_chapter": "big_shop",
+        "ending": "entrepreneur"
+      },
+      {
+        "text": "保持现状，稳定赚钱",
+        "consequences": {
+          "money": 300,
+          "happiness": 10
+        },
+        "next_chapter": "stable_business"
+      }
+    ]
+  },
+
+  "town_shop": {
+    "text": "市里开了家家具店：\n\n生意还不错，你雇佣了两个帮手。但是竞争也越来越激烈，有些大城市的家具开始进入市场。\n现在你需要决定未来的方向。",
+    "choices": [
+      {
+        "text": "转行做建材生意",
+        "consequences": {
+          "money": 200,
+          "reputation": 15
+        },
+        "next_chapter": "building_materials",
+        "ending": "entrepreneur"
+      },
+      {
+        "text": "继续守店，过安稳日子",
+        "consequences": {
+          "happiness": 15,
+          "money": 150
+        },
+        "next_chapter": "life_continues",
+        "ending": "villager"
+      }
+    ]
+  },
+
+  "inherited_craft": {
+    "text": "你继承了父亲的木匠手艺，在镇上小有名气。\n\n每天制作家具，虽然不上，但很有满足感。\n村里人都说你是最好的木匠。",
+    "choices": [
+      {
+        "text": "这就是你想要的生活",
+        "consequences": {
+          "happiness": 20,
+          "reputation": 20
+        },
+        "next_chapter": "craft_master",
+        "ending": "villager"
+      }
+    ]
+  },
+
+  "top_university": {
+    "text": "你考上了北京大学，专业是计算机。\n\n1998年毕业时正值互联网热潮初期，各大公司都在招人。\n你收到了几个offer，需要做出选择。",
+    "choices": [
+      {
+        "text": "去外企，待遇好",
+        "consequences": {
+          "money": 500,
+          "happiness": 5
+        },
+        "next_chapter": "foreign_company",
+        "ending": "engineer"
+      },
+      {
+        "text": "创业搞互联网公司",
+        "consequences": {
+          "money": -1000,
+          "happiness": 15
+        },
+        "next_chapter": "internet_entrepreneur",
+        "ending": "entrepreneur"
+      },
+      {
+        "text": "出国留学深造",
+        "consequences": {
+          "education": 6,
+          "money": -200
+        },
+        "next_chapter": "study_abroad",
+        "ending": "scholar"
+      }
+    ]
+  },
+
+  "graduate_study": {
+    "text": "你研究生毕业后，成为了一名大学教师。\n\n同时，你的文学作品开始在省里的刊物上发表。\n几年后，你成为省里有名的作家和学者。",
+    "choices": [
+      {
+        "text": "继续投身教育和文学创作",
+        "consequences": {
+          "reputation": 30,
+          "happiness": 20
+        },
+        "next_chapter": "famous_scholar",
+        "ending": "scholar"
+      }
+    ]
+  },
+
+  "real_estate_employee": {
+    "text": "你在房地产公司工作了几年，成为了财务主管。\n\n公司发展迅速，你的收入也很可观。\n2000年后，房地产市场更加火爆。",
+    "choices": [
+      {
+        "text": "继续在公司发展",
+        "consequences": {
+          "money": 400,
+          "reputation": 20
+        },
+        "next_chapter": "real_estate_executive",
+        "ending": "official"
+      }
+    ]
+  },
+
+  "south_factory": {
+    "text": "你和几个同学一起去了深圳的电子厂。\n\n工厂的工作简单重复，但工资比家里高很多。\n你看到有些工友开始学技术，准备以后自己开厂。",
+    "choices": [
+      {
+        "text": "学技术，以后自己开厂",
+        "consequences": {
+          "money": 200,
+          "happiness": 5
+        },
+        "next_chapter": "factory_learner",
+        "ending": "entrepreneur"
+      },
+      {
+        "text": "干几年就回家",
+        "consequences": {
+          "money": 300
+        },
+        "next_chapter": "return_home",
+        "ending": "villager"
+      }
+    ]
+  }
+}
